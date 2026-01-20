@@ -3,3 +3,9 @@ Osio 1
 2. git branch six-seven
 3. git clone https://github.com/TopiS-TAI/eka-repo
 4. git log
+
+Osio 2
+1. päivittää muutokset etäarkistoon
+2. näyttää muutokset joita ei ole commitattu ja näyttää nykyisen branchin
+3. vaihtaa branchiin diipadaapa
+4. listaa kaikki branchit
