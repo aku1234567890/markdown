@@ -12,3 +12,6 @@ Osio 2
 
 Osio 3
 1. pyyntö yhdistää koodimuutokset päähaaraan, tarkoituksena että koodi voidaan tarkistaa ennen yhdistämistä virheiden tms varalta
+
+Osio 4
+1. Git on versionhallintatyökalu, github on etäarkisto gitille jota käytetään koodin säilömiseen ja yhteistyöhön kehittäjien välillä
