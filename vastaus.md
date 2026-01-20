@@ -9,3 +9,6 @@ Osio 2
 2. näyttää muutokset joita ei ole commitattu ja näyttää nykyisen branchin
 3. vaihtaa branchiin diipadaapa
 4. listaa kaikki branchit
+
+Osio 3
+1. pyyntö yhdistää koodimuutokset päähaaraan, tarkoituksena että koodi voidaan tarkistaa ennen yhdistämistä virheiden tms varalta
